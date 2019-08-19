@@ -1,5 +1,7 @@
 [SQL]
+```
 SELECT * FROM admin WHERE user_id = "?" and password = "?"
+```
 
 
 [PHP]
